@@ -3,6 +3,12 @@
   "channel": "stable",
   "versions": [
     {
+      "v": "0.6.0",
+      "file": "bin/voled-0.6.0-stable.bin",
+      "size": 1105744,
+      "notes": "Logo, 2 piloty, info o nowej wersji"
+    },
+    {
       "v": "0.5.0",
       "file": "bin/voled-0.5.0-stable.bin",
       "size": 1102096,
