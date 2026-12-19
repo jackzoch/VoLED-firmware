@@ -3,6 +3,12 @@
   "channel": "stable",
   "versions": [
     {
+      "v": "0.5.0",
+      "file": "bin/voled-0.5.0-stable.bin",
+      "size": 1102096,
+      "notes": "Procent i ikona baterii"
+    },
+    {
       "v": "0.4.1",
       "file": "bin/voled-0.4.1-stable.bin",
       "size": 1078304,
