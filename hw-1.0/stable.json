@@ -1,0 +1,12 @@
+{
+  "hw": "1.0",
+  "channel": "stable",
+  "versions": [
+    {
+      "v": "0.4.0",
+      "file": "bin/voled-0.4.0-stable.bin",
+      "size": 1077552,
+      "notes": "Pierwsze wydanie: wynik, pilot, Wi-Fi, aktualizacje"
+    }
+  ]
+}
