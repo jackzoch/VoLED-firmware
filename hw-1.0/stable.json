@@ -3,6 +3,12 @@
   "channel": "stable",
   "versions": [
     {
+      "v": "0.4.1",
+      "file": "bin/voled-0.4.1-stable.bin",
+      "size": 1078304,
+      "notes": "Stabilniejsze Wi-Fi, menu aktualizacji na ekranie"
+    },
+    {
       "v": "0.4.0",
       "file": "bin/voled-0.4.0-stable.bin",
       "size": 1077552,
